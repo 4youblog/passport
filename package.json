@@ -1,0 +1,30 @@
+{
+    "name": "@4youblog/passport",
+    "version": "1.0.0",
+    "description": "4youblog authentication library",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.build.json"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/node": "^25.2.1",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@nestjs/common": "^11.1.13",
+        "@nestjs/core": "^11.1.13",
+        "reflect-metadata": "^0.2.2",
+        "txjs": "^0.1.1"
+    }
+}
